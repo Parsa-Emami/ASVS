@@ -22,6 +22,8 @@ Comprehensive authorization documentation is essential to ensure that security d
 
 Implementing granular authorization controls at the function, data, and field levels ensures that consumers can access only what has been explicitly granted to them.
 
+Requirement 8.2.3 defines the authorization outcome, not a particular implementation mechanism. The field-level read and write permissions documented under requirement 8.1.2 can be enforced using mechanisms such as restricted data transfer objects or projections at a trusted service layer (see requirement 8.3.1). When the read and write permissions for every field of a data item match the respective permissions for the data item itself, data-specific authorization can enforce those field-level permissions as well. Verification still needs to cover fields that are not intended to be readable or writable by the consumer, including fields omitted from the consumer-facing representation.
+
 | # | Description | Level |
 | :---: | :--- | :---: |
 | **8.2.1** | Verify that the application ensures that function-level access is restricted to consumers with explicit permissions. | 1 |
